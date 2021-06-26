@@ -23,7 +23,7 @@ issueは次のような流れで進めます。
 
 疑問・質問
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-`QA-issue作成リンク <https://github.com/BlackPoker/BlackPoker/issues/new?assignees=BlackPoker&labels=question&title=%5BQA%5D+>`_
+`QA-issue作成リンク <https://github.com/BlackPoker/BlackPoker/issues/new?assignees=BlackPoker&labels=question&template=qa.md&title=%5BQA%5D+>`_
 
 
 改善・要望
