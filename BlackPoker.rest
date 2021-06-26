@@ -19,7 +19,7 @@ issueは次のような流れで進めます。
 
 ルールの誤記・記述誤りの指摘
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-`Bugissue作成リンク <https://github.com/BlackPoker/BlackPoker/issues/new?assignees=BlackPoker&labels=bug&template=bug-report-------------------ok.md&title=%5BBUG%5D+>`_
+`Bug-issue作成リンク <https://github.com/BlackPoker/BlackPoker/issues/new?assignees=BlackPoker&labels=bug&template=bug-report-------------------ok.md&title=%5BBUG%5D+>`_
 
 疑問・質問
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
