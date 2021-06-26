@@ -28,7 +28,7 @@ issueは次のような流れで進めます。
 
 改善・要望
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-`改善-issue作成リンク <https://github.com/BlackPoker/BlackPoker/issues/new?assignees=BlackPoker&labels=enhancement&title=%5BKAIZEN%5D+>`_
+`改善-issue作成リンク <https://github.com/BlackPoker/BlackPoker/issues/new?assignees=BlackPoker&labels=enhancement&template=kaizen.md&title=%5BKAIZEN%5D+>`_
 
 
 issueの起票方法がわからない場合
