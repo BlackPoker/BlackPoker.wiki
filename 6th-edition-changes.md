@@ -42,3 +42,7 @@ https://github.com/BlackPoker/BlackPoker/issues/85
 ## アクションの解決と効果の発揮を明確化
 文章を明確化しました。
 https://github.com/BlackPoker/BlackPoker/issues/56
+
+## ルール指針追加
+ルールを作成・修正する際の指針を記載しました。
+https://github.com/BlackPoker/BlackPoker/issues/79
