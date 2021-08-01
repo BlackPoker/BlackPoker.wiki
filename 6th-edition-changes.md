@@ -33,4 +33,12 @@
 
 ## カウンターアクションの対象が変更
 カウンターアクションの対象記述が修正されました。
-#35
+https://github.com/BlackPoker/BlackPoker/issues/35
+
+## アタックアクションの記述修正
+アタッカーがいない場合、ブロックアクションが発生しないようになりました。
+https://github.com/BlackPoker/BlackPoker/issues/85
+
+## アクションの解決と効果の発揮を明確化
+文章を明確化しました。
+https://github.com/BlackPoker/BlackPoker/issues/56
