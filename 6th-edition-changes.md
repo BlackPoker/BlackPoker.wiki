@@ -46,3 +46,7 @@ https://github.com/BlackPoker/BlackPoker/issues/56
 ## ルール指針追加
 ルールを作成・修正する際の指針を記載しました。
 https://github.com/BlackPoker/BlackPoker/issues/79
+
+## クローズのコストが変更$B->$L
+クローズのコストが変更になりました。6.1版で誤って$Dとなっていましたが、v6.2版で$Lに修正されました。
+https://github.com/BlackPoker/BlackPoker/issues/102
